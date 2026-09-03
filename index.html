@@ -2,18 +2,18 @@
 <html lang="en">
 
 <head>
+
     <meta charset="UTF-8">
+
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>Manikeswaram Abdul Rahim | Java Full Stack Developer</title>
 
     <!-- Font Awesome -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
 
     <style>
-        /* =========================
-           GENERAL
-        ========================== */
 
         * {
             box-sizing: border-box;
@@ -23,7 +23,7 @@
         body {
             margin: 0;
             font-family: Arial, Helvetica, sans-serif;
-            background-color: #0b0b0b;
+            background: #0b0b0b;
             color: white;
         }
 
@@ -37,14 +37,14 @@
         ========================== */
 
         nav {
-            background-color: black;
+            background: black;
             color: white;
 
             display: flex;
             justify-content: space-between;
             align-items: center;
 
-            padding: 18px 5%;
+            padding: 15px 5%;
 
             position: sticky;
             top: 0;
@@ -57,15 +57,16 @@
         .role {
             display: flex;
             align-items: center;
+            gap: 12px;
         }
 
-        .role img {
-            width: 55px;
-            height: 55px;
+        .nav-logo {
+            width: 60px;
+            height: 60px;
 
             object-fit: contain;
 
-            margin-right: 12px;
+            border-radius: 8px;
         }
 
         .role h1 {
@@ -75,7 +76,7 @@
         }
 
         .role p {
-            margin: 6px 0 0;
+            margin: 5px 0 0;
 
             color: #39ff14;
 
@@ -85,7 +86,6 @@
         .nav-links {
             display: flex;
 
-            justify-content: center;
             align-items: center;
 
             gap: 20px;
@@ -117,6 +117,7 @@
             display: flex;
 
             justify-content: space-between;
+
             align-items: center;
 
             gap: 40px;
@@ -125,9 +126,11 @@
 
             background:
 
-                radial-gradient(circle at 80% 50%,
-                    rgba(57, 255, 20, 0.10),
-                    transparent 30%),
+                radial-gradient(
+                    circle at 80% 50%,
+                    rgba(57,255,20,0.10),
+                    transparent 30%
+                ),
 
                 #111;
         }
@@ -138,9 +141,11 @@
 
         .about-title {
 
-            font-size: clamp(2.2rem,
-                    5vw,
-                    4rem);
+            font-size: clamp(
+                2.2rem,
+                5vw,
+                4rem
+            );
 
             margin: 0 0 15px;
         }
@@ -151,13 +156,15 @@
 
         .about-description {
 
-            font-size: clamp(1.3rem,
-                    3vw,
-                    2.1rem);
-
-            margin: 10px 0;
+            font-size: clamp(
+                1.3rem,
+                3vw,
+                2.1rem
+            );
 
             color: #ddd;
+
+            margin: 10px 0;
         }
 
         .about-hobby {
@@ -184,7 +191,8 @@
             border: 2px solid #39ff14;
 
             box-shadow:
-                0 0 25px rgba(57, 255, 20, 0.15);
+                0 0 25px
+                rgba(57,255,20,0.15);
         }
 
 
@@ -212,13 +220,14 @@
 
         .project-link {
 
-            background-color:
-                rgb(22, 139, 22);
+            background:
+                rgb(22,139,22);
         }
 
         .download-cv-link {
 
-            border: 1px solid #777;
+            border:
+                1px solid #777;
         }
 
         .project-link:hover,
@@ -242,7 +251,8 @@
 
             font-size: 2rem;
 
-            margin: 0 0 30px;
+            margin:
+                0 0 30px;
         }
 
 
@@ -252,45 +262,56 @@
 
         .services {
 
-            width: 100%;
-
-            background-color:
+            background:
                 #151515;
 
-            padding: 55px 5%;
+            padding:
+                55px 5%;
 
-            text-align: center;
+            text-align:
+                center;
         }
 
         .service-container {
 
-            display: flex;
+            display:
+                flex;
 
-            justify-content: center;
+            justify-content:
+                center;
 
-            align-items: stretch;
+            align-items:
+                stretch;
 
-            gap: 15px;
+            gap:
+                15px;
 
-            flex-wrap: wrap;
+            flex-wrap:
+                wrap;
         }
 
         .service-box {
 
-            width: 190px;
+            width:
+                190px;
 
-            min-height: 170px;
+            min-height:
+                170px;
 
-            background-color:
+            background:
                 #202020;
 
-            border: 1px solid #333;
+            border:
+                1px solid #333;
 
-            padding: 25px 15px;
+            padding:
+                25px 15px;
 
-            text-align: center;
+            text-align:
+                center;
 
-            transition: 0.3s;
+            transition:
+                0.3s;
         }
 
         .service-box:hover {
@@ -304,33 +325,41 @@
 
         .service-box i {
 
-            color: #39ff14;
+            color:
+                #39ff14;
 
-            font-size: 28px;
+            font-size:
+                28px;
 
-            margin-bottom: 15px;
+            margin-bottom:
+                15px;
         }
 
         .service-box h2 {
 
-            color: white;
+            color:
+                white;
 
-            font-size: 17px;
+            font-size:
+                17px;
 
-            margin-top: 0;
-
-            margin-bottom: 10px;
+            margin:
+                0 0 10px;
         }
 
         .service-box p {
 
-            color: #aaa;
+            color:
+                #aaa;
 
-            font-size: 13px;
+            font-size:
+                13px;
 
-            line-height: 1.6;
+            line-height:
+                1.6;
 
-            margin: 0;
+            margin:
+                0;
         }
 
 
@@ -340,30 +369,38 @@
 
         .skills-container {
 
-            background-color:
+            background:
                 #0e0e0e;
 
-            padding: 55px 5%;
+            padding:
+                55px 5%;
         }
 
         .tech-stack {
 
-            max-width: 1000px;
+            max-width:
+                1000px;
 
-            margin: 0 auto 30px;
+            margin:
+                0 auto 30px;
 
-            padding: 20px;
+            padding:
+                20px;
 
             border:
                 1px solid #333;
 
-            border-radius: 10px;
+            border-radius:
+                10px;
 
-            text-align: center;
+            text-align:
+                center;
 
-            line-height: 2;
+            line-height:
+                2;
 
-            color: #ddd;
+            color:
+                #ddd;
         }
 
         .tech-stack strong {
@@ -374,17 +411,23 @@
 
         .skill-group {
 
-            max-width: 1000px;
+            max-width:
+                1000px;
 
-            margin: auto;
+            margin:
+                auto;
 
-            display: flex;
+            display:
+                flex;
 
-            justify-content: center;
+            justify-content:
+                center;
 
-            flex-wrap: wrap;
+            flex-wrap:
+                wrap;
 
-            gap: 12px;
+            gap:
+                12px;
         }
 
         .skill {
@@ -398,7 +441,7 @@
             border-radius:
                 22px;
 
-            background-color:
+            background:
                 #151515;
 
             transition:
@@ -407,10 +450,11 @@
 
         .skill:hover {
 
-            background-color:
+            background:
                 #39ff14;
 
-            color: black;
+            color:
+                black;
 
             transform:
                 translateY(-3px);
@@ -423,7 +467,7 @@
 
         .projects-container {
 
-            background-color:
+            background:
                 #111;
 
             padding:
@@ -432,7 +476,8 @@
 
         .project-category {
 
-            max-width: 1100px;
+            max-width:
+                1100px;
 
             margin:
                 40px auto 20px;
@@ -470,7 +515,7 @@
 
         .project-card {
 
-            background-color:
+            background:
                 #1b1b1b;
 
             border:
@@ -498,7 +543,8 @@
                 translateY(-5px);
 
             box-shadow:
-                0 8px 25px rgba(0, 0, 0, 0.4);
+                0 8px 25px
+                rgba(0,0,0,0.4);
         }
 
 
@@ -506,23 +552,30 @@
 
         .project-image {
 
-            width: 100%;
+            width:
+                100%;
 
-            height: 210px;
+            height:
+                210px;
 
-            object-fit: cover;
+            object-fit:
+                cover;
 
-            border-radius: 8px;
+            border-radius:
+                8px;
 
-            margin-bottom: 15px;
+            margin-bottom:
+                15px;
 
-            display: block;
+            display:
+                block;
 
             transition:
                 0.4s;
         }
 
-        .project-card:hover .project-image {
+        .project-card:hover
+        .project-image {
 
             transform:
                 scale(1.04);
@@ -613,7 +666,7 @@
 
         .education-container {
 
-            background-color:
+            background:
                 #0d0d0d;
 
             color:
@@ -659,8 +712,8 @@
 
         .table-header {
 
-            background-color:
-                rgb(22, 139, 22);
+            background:
+                rgb(22,139,22);
         }
 
 
@@ -670,7 +723,7 @@
 
         .certificate-container {
 
-            background-color:
+            background:
                 #151515;
 
             padding:
@@ -703,7 +756,7 @@
 
         .certificate-list li {
 
-            background-color:
+            background:
                 #202020;
 
             border:
@@ -747,7 +800,7 @@
 
         .contact-container {
 
-            background-color:
+            background:
                 #0a0a0a;
 
             padding:
@@ -777,7 +830,7 @@
 
         .contact-item {
 
-            background-color:
+            background:
                 #161616;
 
             border:
@@ -827,7 +880,7 @@
 
         .declaration-container {
 
-            background-color:
+            background:
                 black;
 
             padding:
@@ -912,6 +965,9 @@
                 flex-wrap:
                     wrap;
 
+                justify-content:
+                    center;
+
                 gap:
                     12px;
             }
@@ -956,6 +1012,21 @@
 
         @media (max-width: 500px) {
 
+            .role h1 {
+
+                font-size:
+                    1rem;
+            }
+
+            .nav-logo {
+
+                width:
+                    50px;
+
+                height:
+                    50px;
+            }
+
             .profile-image {
 
                 width:
@@ -977,6 +1048,7 @@
                     180px;
             }
         }
+
     </style>
 
 </head>
@@ -993,7 +1065,11 @@
 
         <div class="role">
 
-            <img src="https://www.placements.codegnan.com/logo.png" alt="Logo">
+            <!-- YOUR NEW LOGO -->
+            <img
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTI7HTW9mEyy2oIeThKutquFfZycjvzYVwEoHv4ZUC3lg&s=10"
+                alt="Manikeswaram Logo"
+                class="nav-logo">
 
             <div>
 
@@ -1046,7 +1122,9 @@
          ABOUT
     ================================== -->
 
-    <section class="about-container" id="about">
+    <section
+        class="about-container"
+        id="about">
 
         <div class="about">
 
@@ -1086,21 +1164,27 @@
 
             <div>
 
-                <a href="#projects" class="project-link">
+                <a
+                    href="#projects"
+                    class="project-link">
 
                     View Projects
 
-                    <i class="fa-regular fa-eye">
+                    <i
+                        class="fa-regular fa-eye">
                     </i>
 
                 </a>
 
 
-                <a href="#contact" class="download-cv-link">
+                <a
+                    href="#contact"
+                    class="download-cv-link">
 
                     Contact Me
 
-                    <i class="fa-solid fa-envelope">
+                    <i
+                        class="fa-solid fa-envelope">
                     </i>
 
                 </a>
@@ -1110,9 +1194,12 @@
         </div>
 
 
-        <!-- YOUR PHOTO -->
+        <!-- YOUR PROFILE PHOTO -->
 
-        <img src="./DSC_3998.jpg.jpeg" alt="Manikeswaram Abdul Rahim" class="profile-image">
+        <img
+            src="./DSC_3998.jpg.jpeg"
+            alt="Manikeswaram Abdul Rahim"
+            class="profile-image">
 
     </section>
 
@@ -1134,7 +1221,8 @@
 
             <div class="service-box">
 
-                <i class="fas fa-laptop-code">
+                <i
+                    class="fas fa-laptop-code">
                 </i>
 
                 <h2>
@@ -1150,10 +1238,10 @@
             </div>
 
 
-
             <div class="service-box">
 
-                <i class="fas fa-server">
+                <i
+                    class="fas fa-server">
                 </i>
 
                 <h2>
@@ -1168,10 +1256,10 @@
             </div>
 
 
-
             <div class="service-box">
 
-                <i class="fas fa-database">
+                <i
+                    class="fas fa-database">
                 </i>
 
                 <h2>
@@ -1186,10 +1274,10 @@
             </div>
 
 
-
             <div class="service-box">
 
-                <i class="fas fa-code">
+                <i
+                    class="fas fa-code">
                 </i>
 
                 <h2>
@@ -1205,10 +1293,10 @@
             </div>
 
 
-
             <div class="service-box">
 
-                <i class="fas fa-plug">
+                <i
+                    class="fas fa-plug">
                 </i>
 
                 <h2>
@@ -1223,10 +1311,10 @@
             </div>
 
 
-
             <div class="service-box">
 
-                <i class="fab fa-github">
+                <i
+                    class="fab fa-github">
                 </i>
 
                 <h2>
@@ -1251,7 +1339,9 @@
          SKILLS
     ================================== -->
 
-    <section class="skills-container" id="skills">
+    <section
+        class="skills-container"
+        id="skills">
 
         <h1 class="section-title">
             Technical Skills
@@ -1269,8 +1359,7 @@
             REST APIs |
             Microservices |
             JavaScript |
-            Maven |
-            Swagger
+            Maven
 
         </div>
 
@@ -1344,9 +1433,7 @@
             <span class="skill">
                 GitHub
             </span>
-            <span class="skill">
-                Swagger
-            </span>
+
         </div>
 
     </section>
@@ -1357,17 +1444,16 @@
          PROJECTS
     ================================== -->
 
-    <section class="projects-container" id="projects">
+    <section
+        class="projects-container"
+        id="projects">
 
         <h1 class="section-title">
             Projects
         </h1>
 
 
-
-        <!-- =========================
-             ADVANCED JAVA
-        ========================== -->
+        <!-- ADVANCED JAVA PROJECTS -->
 
         <h2 class="project-category">
             Advanced Java Projects
@@ -1377,48 +1463,39 @@
         <div class="project-list">
 
 
-            <!-- CAFE CONNECT -->
+            <!-- 1 CAFE CONNECT -->
 
             <div class="project-card">
 
-                <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=1000&q=80"
-                    alt="Cafe Connect" class="project-image">
-
+                <img
+                    src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=1000&q=80"
+                    alt="Cafe Connect"
+                    class="project-image">
 
                 <span class="project-number">
                     1.
                 </span>
 
-
                 <h3>
                     Cafe Connect
                 </h3>
 
-
                 <span class="project-tech">
-
-                    Servlets |
-                    Java |
-                    HTML |
-                    CSS |
-                    MySQL
-
+                    Servlets | Java | HTML | CSS | MySQL
                 </span>
 
-
                 <p>
-
                     A Java web application developed
                     using Servlets for cafe management
                     and related operations.
-
                 </p>
 
-
-                <a class="github-btn" href="https://github.com/MANIKESWARAMABDULRAHIM/AdvCafeConnect" target="_blank">
+                <a
+                    class="github-btn"
+                    href="https://github.com/MANIKESWARAMABDULRAHIM/AdvCafeConnect"
+                    target="_blank">
 
                     <i class="fab fa-github"></i>
-
                     View GitHub
 
                 </a>
@@ -1427,47 +1504,39 @@
 
 
 
-            <!-- FARM PLUS -->
+            <!-- 2 FARM PLUS -->
 
             <div class="project-card">
 
-                <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1000&q=80"
-                    alt="Farm Plus" class="project-image">
-
+                <img
+                    src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1000&q=80"
+                    alt="Farm Plus"
+                    class="project-image">
 
                 <span class="project-number">
                     2.
                 </span>
 
-
                 <h3>
                     Farm Plus
                 </h3>
 
-
                 <span class="project-tech">
-
-                    Spring Boot |
-                    Java |
-                    REST API |
-                    MySQL
-
+                    Spring Boot | Java | REST API | MySQL
                 </span>
 
-
                 <p>
-
                     A Spring Boot based farm management
                     application for managing farmer
                     information and agricultural advice.
-
                 </p>
 
-
-                <a class="github-btn" href="https://github.com/MANIKESWARAMABDULRAHIM/FMS2" target="_blank">
+                <a
+                    class="github-btn"
+                    href="https://github.com/MANIKESWARAMABDULRAHIM/FMS2"
+                    target="_blank">
 
                     <i class="fab fa-github"></i>
-
                     View GitHub
 
                 </a>
@@ -1476,49 +1545,39 @@
 
 
 
-            <!-- LIBRARY -->
+            <!-- 3 LIBRARY MANAGEMENT -->
 
             <div class="project-card">
 
-                <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=1000&q=80"
-                    alt="Library Management System" class="project-image">
-
+                <img
+                    src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=1000&q=80"
+                    alt="Library Management System"
+                    class="project-image">
 
                 <span class="project-number">
                     3.
                 </span>
 
-
                 <h3>
                     Library Management System
                 </h3>
 
-
                 <span class="project-tech">
-
-                    Spring Boot |
-                    Java |
-                    REST API |
-                    MySQL
-
+                    Spring Boot | Java | REST API | MySQL
                 </span>
 
-
                 <p>
-
                     A library management application
                     developed using Spring Boot for
                     managing books and library records.
-
                 </p>
 
-
-                <a class="github-btn"
+                <a
+                    class="github-btn"
                     href="https://github.com/MANIKESWARAMABDULRAHIM/BMS-Spring-LIBRARY-MANAGEMENT-SYSTEM"
                     target="_blank">
 
                     <i class="fab fa-github"></i>
-
                     View GitHub
 
                 </a>
@@ -1527,49 +1586,39 @@
 
 
 
-            <!-- LEAVE MANAGEMENT -->
+            <!-- 4 LEAVE MANAGEMENT -->
 
             <div class="project-card">
 
-                <img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=1000&q=80"
-                    alt="Leave Management System" class="project-image">
-
+                <img
+                    src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=1000&q=80"
+                    alt="Leave Management System"
+                    class="project-image">
 
                 <span class="project-number">
                     4.
                 </span>
 
-
                 <h3>
                     Leave Management System
                 </h3>
 
-
                 <span class="project-tech">
-
-                    Spring Boot |
-                    Java |
-                    REST API |
-                    MySQL
-
+                    Spring Boot | Java | REST API | MySQL
                 </span>
 
-
                 <p>
-
                     A Spring Boot application designed
                     for managing employee leave-related
                     information and operations.
-
                 </p>
 
-
-                <a class="github-btn"
+                <a
+                    class="github-btn"
                     href="https://github.com/MANIKESWARAMABDULRAHIM/BMS-Spring-LIBRARY-MANAGEMENT-SYSTEM"
                     target="_blank">
 
                     <i class="fab fa-github"></i>
-
                     View GitHub
 
                 </a>
@@ -1578,48 +1627,39 @@
 
 
 
-            <!-- HOSPITAL JDBC -->
+            <!-- 5 HOSPITAL JDBC -->
 
             <div class="project-card">
 
-                <img src="https://images.unsplash.com/photo-1586773860418-d37222d8fce3?auto=format&fit=crop&w=1000&q=80"
-                    alt="Hospital Management System" class="project-image">
-
+                <img
+                    src="https://images.unsplash.com/photo-1586773860418-d37222d8fce3?auto=format&fit=crop&w=1000&q=80"
+                    alt="Hospital Management System"
+                    class="project-image">
 
                 <span class="project-number">
                     5.
                 </span>
 
-
                 <h3>
                     Hospital Management System
                 </h3>
 
-
                 <span class="project-tech">
-
-                    JDBC |
-                    Java |
-                    MySQL
-
+                    JDBC | Java | MySQL
                 </span>
 
-
                 <p>
-
                     A Java JDBC based hospital patient
                     record management application for
                     handling patient-related records.
-
                 </p>
 
-
-                <a class="github-btn"
+                <a
+                    class="github-btn"
                     href="https://github.com/MANIKESWARAMABDULRAHIM/Hospital-Patient-Record-Management-System"
                     target="_blank">
 
                     <i class="fab fa-github"></i>
-
                     View GitHub
 
                 </a>
@@ -1631,9 +1671,7 @@
 
 
 
-        <!-- =========================
-             FRONT END
-        ========================== -->
+        <!-- FRONT END PROJECTS -->
 
         <h2 class="project-category">
             Front End Projects
@@ -1643,46 +1681,39 @@
         <div class="project-list">
 
 
-            <!-- PORTFOLIO -->
+            <!-- 1 PORTFOLIO -->
 
             <div class="project-card">
 
-                <img src="https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?auto=format&fit=crop&w=1000&q=80"
-                    alt="Portfolio Website" class="project-image">
-
+                <img
+                    src="https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?auto=format&fit=crop&w=1000&q=80"
+                    alt="Portfolio Website"
+                    class="project-image">
 
                 <span class="project-number">
                     1.
                 </span>
 
-
                 <h3>
                     Portfolio Website
                 </h3>
 
-
                 <span class="project-tech">
-
-                    HTML |
-                    CSS |
-                    JavaScript
-
+                    HTML | CSS | JavaScript
                 </span>
 
-
                 <p>
-
                     A responsive personal portfolio
                     website showcasing technical skills,
                     education, certifications and projects.
-
                 </p>
 
-
-                <a class="github-btn" href="https://github.com/MANIKESWARAMABDULRAHIM/portfolio" target="_blank">
+                <a
+                    class="github-btn"
+                    href="https://github.com/MANIKESWARAMABDULRAHIM/portfolio"
+                    target="_blank">
 
                     <i class="fab fa-github"></i>
-
                     View GitHub
 
                 </a>
@@ -1691,48 +1722,39 @@
 
 
 
-            <!-- E COMMERCE -->
+            <!-- 2 E COMMERCE -->
 
             <div class="project-card">
 
-                <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=1000&q=80"
-                    alt="E-Commerce Website" class="project-image">
-
+                <img
+                    src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=1000&q=80"
+                    alt="E-Commerce Website"
+                    class="project-image">
 
                 <span class="project-number">
                     2.
                 </span>
 
-
                 <h3>
                     E-Commerce Website
                 </h3>
 
-
                 <span class="project-tech">
-
-                    HTML |
-                    CSS |
-                    JavaScript |
-                    Boot Strap
-
+                    HTML | CSS | JavaScript
                 </span>
 
-
                 <p>
-
                     A front-end e-commerce website
                     designed with a responsive shopping
                     interface and modern layout.
-
                 </p>
 
-
-                <a class="github-btn" href="https://github.com/MANIKESWARAMABDULRAHIM/E-commerce-Website"
+                <a
+                    class="github-btn"
+                    href="https://github.com/MANIKESWARAMABDULRAHIM/E-commerce-Website"
                     target="_blank">
 
                     <i class="fab fa-github"></i>
-
                     View GitHub
 
                 </a>
@@ -1741,48 +1763,39 @@
 
 
 
-            <!-- BOOK MY SHOW -->
+            <!-- 3 BOOK MY SHOW -->
 
             <div class="project-card">
 
-                <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1000&q=80"
-                    alt="BookMyShow Clone" class="project-image">
-
+                <img
+                    src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1000&q=80"
+                    alt="BookMyShow Clone"
+                    class="project-image">
 
                 <span class="project-number">
                     3.
                 </span>
 
-
                 <h3>
                     BookMyShow Clone
                 </h3>
 
-
                 <span class="project-tech">
-
-                    HTML |
-                    CSS |
-                    JavaScript |
-                    Boot Strap
-
+                    HTML | CSS | JavaScript
                 </span>
 
-
                 <p>
-
                     A movie booking website clone with
                     a user-friendly interface inspired
                     by online movie ticket booking platforms.
-
                 </p>
 
-
-                <a class="github-btn" href="https://github.com/MANIKESWARAMABDULRAHIM/Book-My-Show-Clone"
+                <a
+                    class="github-btn"
+                    href="https://github.com/MANIKESWARAMABDULRAHIM/Book-My-Show-Clone"
                     target="_blank">
 
                     <i class="fab fa-github"></i>
-
                     View GitHub
 
                 </a>
@@ -1791,47 +1804,39 @@
 
 
 
-            <!-- REACT HMS -->
+            <!-- 4 REACT HMS -->
 
             <div class="project-card">
 
-                <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1000&q=80"
-                    alt="Hospital Management System React" class="project-image">
-
+                <img
+                    src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1000&q=80"
+                    alt="Hospital Management System React"
+                    class="project-image">
 
                 <span class="project-number">
                     4.
                 </span>
 
-
                 <h3>
                     Hospital Management System (HMS)
                 </h3>
 
-
                 <span class="project-tech">
-
-                    React.js |
-                    JavaScript |
-                    HTML |
-                    CSS
-
+                    React.js | JavaScript | HTML | CSS
                 </span>
 
-
                 <p>
-
                     A React-based hospital management
                     project demonstrating component-based
                     frontend development.
-
                 </p>
 
-
-                <a class="github-btn" href="https://github.com/MANIKESWARAMABDULRAHIM/react-search" target="_blank">
+                <a
+                    class="github-btn"
+                    href="https://github.com/MANIKESWARAMABDULRAHIM/react-search"
+                    target="_blank">
 
                     <i class="fab fa-github"></i>
-
                     View GitHub
 
                 </a>
@@ -1849,7 +1854,9 @@
          EDUCATION
     ================================== -->
 
-    <section class="education-container" id="education">
+    <section
+        class="education-container"
+        id="education">
 
         <h1 class="section-title">
             Education
@@ -1860,29 +1867,17 @@
 
             <tr class="table-header">
 
-                <th>
-                    Qualification
-                </th>
+                <th>Qualification</th>
 
-                <th>
-                    Institution
-                </th>
+                <th>Institution</th>
 
-                <th>
-                    Branch
-                </th>
+                <th>Branch</th>
 
-                <th>
-                    Year
-                </th>
+                <th>Year</th>
 
-                <th>
-                    Location
-                </th>
+                <th>Location</th>
 
-                <th>
-                    Percentage
-                </th>
+                <th>Percentage</th>
 
             </tr>
 
@@ -1911,7 +1906,7 @@
                 </td>
 
                 <td>
-                    74.5%
+                    82.5%
                 </td>
 
             </tr>
@@ -1984,7 +1979,9 @@
          CERTIFICATIONS
     ================================== -->
 
-    <section class="certificate-container" id="certifications">
+    <section
+        class="certificate-container"
+        id="certifications">
 
         <h1 class="section-title">
             Certifications
@@ -2082,7 +2079,9 @@
          CONTACT
     ================================== -->
 
-    <section class="contact-container" id="contact">
+    <section
+        class="contact-container"
+        id="contact">
 
         <h1 class="section-title">
             Contact
@@ -2098,7 +2097,8 @@
 
                 Email:
 
-                <a href="mailto:manikeswaramabdulrahim146@gmail.com">
+                <a
+                    href="mailto:manikeswaramabdulrahim146@gmail.com">
 
                     manikeswaramabdulrahim146@gmail.com
 
@@ -2114,7 +2114,9 @@
 
                 GitHub:
 
-                <a href="https://github.com/MANIKESWARAMABDULRAHIM" target="_blank">
+                <a
+                    href="https://github.com/MANIKESWARAMABDULRAHIM"
+                    target="_blank">
 
                     MANIKESWARAMABDULRAHIM
 
@@ -2130,7 +2132,9 @@
 
                 LinkedIn:
 
-                <a href="https://www.linkedin.com/in/manikeswaram-abdul-rahim-342313296/" target="_blank">
+                <a
+                    href="https://www.linkedin.com/in/manikeswaram-abdul-rahim-342313296/"
+                    target="_blank">
 
                     Manikeswaram Abdul Rahim
 
