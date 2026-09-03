@@ -15,6 +15,10 @@
 
     <style>
 
+        /* =========================================
+           GENERAL
+        ========================================== */
+
         * {
             box-sizing: border-box;
             scroll-behavior: smooth;
@@ -23,7 +27,7 @@
         body {
             margin: 0;
             font-family: Arial, Helvetica, sans-serif;
-            background: #0b0b0b;
+            background-color: #0b0b0b;
             color: white;
         }
 
@@ -31,13 +35,19 @@
             scroll-margin-top: 90px;
         }
 
+        .section-title {
+            text-align: center;
+            font-size: 2rem;
+            margin: 0 0 35px;
+        }
 
-        /* =========================
+
+        /* =========================================
            NAVBAR
-        ========================== */
+        ========================================== */
 
         nav {
-            background: black;
+            background-color: black;
             color: white;
 
             display: flex;
@@ -71,33 +81,25 @@
 
         .role h1 {
             margin: 0;
-
             font-size: 1.25rem;
         }
 
         .role p {
             margin: 5px 0 0;
-
             color: #39ff14;
-
             font-size: 0.9rem;
         }
 
         .nav-links {
             display: flex;
-
             align-items: center;
-
             gap: 20px;
         }
 
         .nav-links a {
             color: white;
-
             text-decoration: none;
-
             font-size: 0.95rem;
-
             transition: 0.3s;
         }
 
@@ -106,18 +108,16 @@
         }
 
 
-        /* =========================
+        /* =========================================
            ABOUT
-        ========================== */
+        ========================================== */
 
         .about-container {
 
             min-height: 520px;
 
             display: flex;
-
             justify-content: space-between;
-
             align-items: center;
 
             gap: 40px;
@@ -125,13 +125,11 @@
             padding: 70px 7%;
 
             background:
-
                 radial-gradient(
                     circle at 80% 50%,
-                    rgba(57,255,20,0.10),
+                    rgba(57, 255, 20, 0.10),
                     transparent 30%
                 ),
-
                 #111;
         }
 
@@ -181,7 +179,6 @@
         .profile-image {
 
             width: 230px;
-
             height: 280px;
 
             object-fit: cover;
@@ -192,13 +189,13 @@
 
             box-shadow:
                 0 0 25px
-                rgba(57,255,20,0.15);
+                rgba(57, 255, 20, 0.15);
         }
 
 
-        /* =========================
+        /* =========================================
            BUTTONS
-        ========================== */
+        ========================================== */
 
         .project-link,
         .download-cv-link {
@@ -220,8 +217,8 @@
 
         .project-link {
 
-            background:
-                rgb(22,139,22);
+            background-color:
+                rgb(22, 139, 22);
         }
 
         .download-cv-link {
@@ -241,28 +238,13 @@
         }
 
 
-        /* =========================
-           COMMON TITLE
-        ========================== */
-
-        .section-title {
-
-            text-align: center;
-
-            font-size: 2rem;
-
-            margin:
-                0 0 30px;
-        }
-
-
-        /* =========================
-           SERVICES
-        ========================== */
+        /* =========================================
+           WHAT I DO
+        ========================================== */
 
         .services {
 
-            background:
+            background-color:
                 #151515;
 
             padding:
@@ -298,7 +280,7 @@
             min-height:
                 170px;
 
-            background:
+            background-color:
                 #202020;
 
             border:
@@ -363,29 +345,32 @@
         }
 
 
-        /* =========================
+        /* =========================================
            SKILLS
-        ========================== */
+        ========================================== */
 
         .skills-container {
 
-            background:
+            background-color:
                 #0e0e0e;
 
             padding:
-                55px 5%;
+                60px 5%;
         }
 
         .tech-stack {
 
             max-width:
-                1000px;
+                1050px;
 
             margin:
-                0 auto 30px;
+                0 auto 35px;
 
             padding:
-                20px;
+                22px;
+
+            background:
+                #151515;
 
             border:
                 1px solid #333;
@@ -401,6 +386,9 @@
 
             color:
                 #ddd;
+
+            font-size:
+                1rem;
         }
 
         .tech-stack strong {
@@ -409,40 +397,103 @@
                 #39ff14;
         }
 
-        .skill-group {
+        .skill-category {
 
             max-width:
-                1000px;
+                1050px;
 
             margin:
-                auto;
+                25px auto;
+
+            padding:
+                22px;
+
+            background:
+                #151515;
+
+            border:
+                1px solid #333;
+
+            border-radius:
+                10px;
+
+            transition:
+                0.3s;
+        }
+
+        .skill-category:hover {
+
+            border-color:
+                #39ff14;
+
+            transform:
+                translateY(-3px);
+        }
+
+        .skill-category h2 {
+
+            color:
+                white;
+
+            font-size:
+                1.25rem;
+
+            margin:
+                0 0 18px;
+
+            padding-bottom:
+                12px;
+
+            border-bottom:
+                1px solid #333;
+        }
+
+        .skill-category h2 i {
+
+            color:
+                #39ff14;
+
+            margin-right:
+                10px;
+        }
+
+        .skill-group {
 
             display:
                 flex;
 
             justify-content:
-                center;
+                flex-start;
 
             flex-wrap:
                 wrap;
 
             gap:
-                12px;
+                10px;
         }
 
         .skill {
 
+            display:
+                inline-block;
+
             padding:
-                10px 17px;
+                9px 15px;
+
+            background:
+                #202020;
 
             border:
                 1px solid #39ff14;
 
             border-radius:
-                22px;
+                20px;
 
-            background:
-                #151515;
+            color:
+                white;
+
+            font-size:
+                0.9rem;
 
             transition:
                 0.3s;
@@ -461,9 +512,9 @@
         }
 
 
-        /* =========================
+        /* =========================================
            PROJECTS
-        ========================== */
+        ========================================== */
 
         .projects-container {
 
@@ -546,9 +597,6 @@
                 0 8px 25px
                 rgba(0,0,0,0.4);
         }
-
-
-        /* PROJECT IMAGE */
 
         .project-image {
 
@@ -660,9 +708,9 @@
         }
 
 
-        /* =========================
+        /* =========================================
            EDUCATION
-        ========================== */
+        ========================================== */
 
         .education-container {
 
@@ -713,13 +761,13 @@
         .table-header {
 
             background:
-                rgb(22,139,22);
+                rgb(22, 139, 22);
         }
 
 
-        /* =========================
+        /* =========================================
            CERTIFICATIONS
-        ========================== */
+        ========================================== */
 
         .certificate-container {
 
@@ -794,9 +842,9 @@
         }
 
 
-        /* =========================
+        /* =========================================
            CONTACT
-        ========================== */
+        ========================================== */
 
         .contact-container {
 
@@ -874,9 +922,9 @@
         }
 
 
-        /* =========================
+        /* =========================================
            FOOTER
-        ========================== */
+        ========================================== */
 
         .declaration-container {
 
@@ -945,9 +993,9 @@
         }
 
 
-        /* =========================
+        /* =========================================
            RESPONSIVE
-        ========================== */
+        ========================================== */
 
         @media (max-width: 900px) {
 
@@ -1013,7 +1061,6 @@
         @media (max-width: 500px) {
 
             .role h1 {
-
                 font-size:
                     1rem;
             }
@@ -1047,6 +1094,7 @@
                 height:
                     180px;
             }
+
         }
 
     </style>
@@ -1057,15 +1105,15 @@
 <body>
 
 
-    <!-- =================================
+    <!-- =========================================
          NAVIGATION
-    ================================== -->
+    ========================================== -->
 
     <nav>
 
         <div class="role">
 
-            <!-- YOUR NEW LOGO -->
+            <!-- NEW LOGO -->
             <img
                 src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTI7HTW9mEyy2oIeThKutquFfZycjvzYVwEoHv4ZUC3lg&s=10"
                 alt="Manikeswaram Logo"
@@ -1118,9 +1166,9 @@
 
 
 
-    <!-- =================================
+    <!-- =========================================
          ABOUT
-    ================================== -->
+    ========================================== -->
 
     <section
         class="about-container"
@@ -1150,8 +1198,9 @@
 
                 Hello, I'm Manikeswaram Abdul Rahim,
                 a Java Full Stack Developer with strong
-                fundamentals in Java, Spring Boot,
-                REST APIs, frontend technologies and MySQL.
+                fundamentals in Core Java, Advanced Java,
+                Spring Boot, REST APIs, React.js,
+                frontend technologies and MySQL.
 
                 <br><br>
 
@@ -1170,9 +1219,7 @@
 
                     View Projects
 
-                    <i
-                        class="fa-regular fa-eye">
-                    </i>
+                    <i class="fa-regular fa-eye"></i>
 
                 </a>
 
@@ -1183,9 +1230,7 @@
 
                     Contact Me
 
-                    <i
-                        class="fa-solid fa-envelope">
-                    </i>
+                    <i class="fa-solid fa-envelope"></i>
 
                 </a>
 
@@ -1194,7 +1239,7 @@
         </div>
 
 
-        <!-- YOUR PROFILE PHOTO -->
+        <!-- PROFILE PHOTO -->
 
         <img
             src="./DSC_3998.jpg.jpeg"
@@ -1205,9 +1250,9 @@
 
 
 
-    <!-- =================================
+    <!-- =========================================
          WHAT I DO
-    ================================== -->
+    ========================================== -->
 
     <section class="services">
 
@@ -1221,18 +1266,16 @@
 
             <div class="service-box">
 
-                <i
-                    class="fas fa-laptop-code">
-                </i>
+                <i class="fab fa-java"></i>
 
                 <h2>
-                    Java Development
+                    Core Java
                 </h2>
 
                 <p>
-                    Developing backend applications
-                    using Java and object-oriented
-                    programming.
+                    Developing applications using
+                    Java, OOPs, collections,
+                    exception handling and Java 8.
                 </p>
 
             </div>
@@ -1240,17 +1283,15 @@
 
             <div class="service-box">
 
-                <i
-                    class="fas fa-server">
-                </i>
+                <i class="fas fa-server"></i>
 
                 <h2>
-                    Spring Boot
+                    Advanced Java
                 </h2>
 
                 <p>
-                    Building RESTful backend applications
-                    using Spring Boot and Maven.
+                    Working with JDBC, Servlets,
+                    JSP, Spring and Spring Boot.
                 </p>
 
             </div>
@@ -1258,17 +1299,15 @@
 
             <div class="service-box">
 
-                <i
-                    class="fas fa-database">
-                </i>
+                <i class="fas fa-layer-group"></i>
 
                 <h2>
-                    Database
+                    Full Stack
                 </h2>
 
                 <p>
-                    Working with MySQL, JDBC and
-                    database-driven applications.
+                    Building complete applications
+                    using backend and frontend technologies.
                 </p>
 
             </div>
@@ -1276,18 +1315,15 @@
 
             <div class="service-box">
 
-                <i
-                    class="fas fa-code">
-                </i>
+                <i class="fab fa-react"></i>
 
                 <h2>
-                    Frontend
+                    React.js
                 </h2>
 
                 <p>
-                    Creating responsive interfaces using
-                    HTML, CSS, JavaScript, Bootstrap
-                    and React.js.
+                    Creating component-based and
+                    responsive React applications.
                 </p>
 
             </div>
@@ -1295,17 +1331,15 @@
 
             <div class="service-box">
 
-                <i
-                    class="fas fa-plug">
-                </i>
+                <i class="fas fa-database"></i>
 
                 <h2>
-                    REST APIs
+                    MySQL
                 </h2>
 
                 <p>
-                    Designing and integrating REST APIs
-                    for full-stack applications.
+                    Designing databases and working
+                    with SQL and JDBC.
                 </p>
 
             </div>
@@ -1313,17 +1347,15 @@
 
             <div class="service-box">
 
-                <i
-                    class="fab fa-github">
-                </i>
+                <i class="fab fa-github"></i>
 
                 <h2>
                     Git & GitHub
                 </h2>
 
                 <p>
-                    Managing source code and projects
-                    using Git and GitHub.
+                    Managing source code and
+                    development projects.
                 </p>
 
             </div>
@@ -1335,9 +1367,9 @@
 
 
 
-    <!-- =================================
-         SKILLS
-    ================================== -->
+    <!-- =========================================
+         TECHNICAL SKILLS
+    ========================================== -->
 
     <section
         class="skills-container"
@@ -1348,91 +1380,272 @@
         </h1>
 
 
+        <!-- TECH STACK -->
+
         <div class="tech-stack">
 
             <strong>
                 Tech Stack:
             </strong>
 
-            React.js |
+            Core Java |
+            Advanced Java |
             Spring Boot |
             REST APIs |
-            Microservices |
+            React.js |
             JavaScript |
+            HTML |
+            CSS |
+            Bootstrap |
+            MySQL |
+            Git |
+            GitHub |
             Maven
 
         </div>
 
 
-        <div class="skill-group">
 
-            <span class="skill">
-                Java
-            </span>
+        <!-- CORE JAVA -->
 
-            <span class="skill">
-                Java Full Stack
-            </span>
+        <div class="skill-category">
 
-            <span class="skill">
-                Spring Boot
-            </span>
+            <h2>
 
-            <span class="skill">
-                REST APIs
-            </span>
+                <i class="fab fa-java"></i>
 
-            <span class="skill">
-                Microservices
-            </span>
+                Core Java
 
-            <span class="skill">
-                React.js
-            </span>
+            </h2>
 
-            <span class="skill">
-                JavaScript
-            </span>
 
-            <span class="skill">
-                HTML
-            </span>
+            <div class="skill-group">
 
-            <span class="skill">
-                CSS
-            </span>
+                <span class="skill">
+                    Java
+                </span>
 
-            <span class="skill">
-                Bootstrap
-            </span>
+                <span class="skill">
+                    OOPs
+                </span>
 
-            <span class="skill">
-                MySQL
-            </span>
+                <span class="skill">
+                    Inheritance
+                </span>
 
-            <span class="skill">
-                JDBC
-            </span>
+                <span class="skill">
+                    Polymorphism
+                </span>
 
-            <span class="skill">
-                Servlets
-            </span>
+                <span class="skill">
+                    Abstraction
+                </span>
 
-            <span class="skill">
-                Maven
-            </span>
+                <span class="skill">
+                    Encapsulation
+                </span>
 
-            <span class="skill">
-                Eclipse
-            </span>
+                <span class="skill">
+                    Exception Handling
+                </span>
 
-            <span class="skill">
-                Git
-            </span>
+                <span class="skill">
+                    Collections
+                </span>
 
-            <span class="skill">
-                GitHub
-            </span>
+                <span class="skill">
+                    Multithreading
+                </span>
+
+                <span class="skill">
+                    Java 8
+                </span>
+
+                <span class="skill">
+                    Streams
+                </span>
+
+                <span class="skill">
+                    Lambda Expressions
+                </span>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- ADVANCED JAVA -->
+
+        <div class="skill-category">
+
+            <h2>
+
+                <i class="fas fa-server"></i>
+
+                Advanced Java
+
+            </h2>
+
+
+            <div class="skill-group">
+
+                <span class="skill">
+                    JDBC
+                </span>
+
+                <span class="skill">
+                    Servlets
+                </span>
+
+                <span class="skill">
+                    JSP
+                </span>
+
+                <span class="skill">
+                    MVC
+                </span>
+
+                <span class="skill">
+                    Spring
+                </span>
+
+                <span class="skill">
+                    Spring Boot
+                </span>
+
+                <span class="skill">
+                    REST APIs
+                </span>
+
+                <span class="skill">
+                    Microservices
+                </span>
+
+                <span class="skill">
+                    Maven
+                </span>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- FRONT END -->
+
+        <div class="skill-category">
+
+            <h2>
+
+                <i class="fas fa-code"></i>
+
+                Front End
+
+            </h2>
+
+
+            <div class="skill-group">
+
+                <span class="skill">
+                    HTML
+                </span>
+
+                <span class="skill">
+                    CSS
+                </span>
+
+                <span class="skill">
+                    JavaScript
+                </span>
+
+                <span class="skill">
+                    Bootstrap
+                </span>
+
+                <span class="skill">
+                    React.js
+                </span>
+
+                <span class="skill">
+                    Responsive Web Design
+                </span>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- DATABASE -->
+
+        <div class="skill-category">
+
+            <h2>
+
+                <i class="fas fa-database"></i>
+
+                Database
+
+            </h2>
+
+
+            <div class="skill-group">
+
+                <span class="skill">
+                    MySQL
+                </span>
+
+                <span class="skill">
+                    SQL
+                </span>
+
+                <span class="skill">
+                    JDBC
+                </span>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- TOOLS -->
+
+        <div class="skill-category">
+
+            <h2>
+
+                <i class="fas fa-screwdriver-wrench"></i>
+
+                Tools & Technologies
+
+            </h2>
+
+
+            <div class="skill-group">
+
+                <span class="skill">
+                    Eclipse
+                </span>
+
+                <span class="skill">
+                    Maven
+                </span>
+
+                <span class="skill">
+                    Git
+                </span>
+
+                <span class="skill">
+                    GitHub
+                </span>
+
+                <span class="skill">
+                    REST API
+                </span>
+
+            </div>
 
         </div>
 
@@ -1440,9 +1653,9 @@
 
 
 
-    <!-- =================================
+    <!-- =========================================
          PROJECTS
-    ================================== -->
+    ========================================== -->
 
     <section
         class="projects-container"
@@ -1453,7 +1666,8 @@
         </h1>
 
 
-        <!-- ADVANCED JAVA PROJECTS -->
+
+        <!-- ADVANCED JAVA -->
 
         <h2 class="project-category">
             Advanced Java Projects
@@ -1463,7 +1677,7 @@
         <div class="project-list">
 
 
-            <!-- 1 CAFE CONNECT -->
+            <!-- CAFE CONNECT -->
 
             <div class="project-card">
 
@@ -1472,23 +1686,36 @@
                     alt="Cafe Connect"
                     class="project-image">
 
+
                 <span class="project-number">
                     1.
                 </span>
+
 
                 <h3>
                     Cafe Connect
                 </h3>
 
+
                 <span class="project-tech">
-                    Servlets | Java | HTML | CSS | MySQL
+
+                    Servlets |
+                    Java |
+                    HTML |
+                    CSS |
+                    MySQL
+
                 </span>
 
+
                 <p>
+
                     A Java web application developed
                     using Servlets for cafe management
                     and related operations.
+
                 </p>
+
 
                 <a
                     class="github-btn"
@@ -1496,6 +1723,7 @@
                     target="_blank">
 
                     <i class="fab fa-github"></i>
+
                     View GitHub
 
                 </a>
@@ -1504,7 +1732,7 @@
 
 
 
-            <!-- 2 FARM PLUS -->
+            <!-- FARM PLUS -->
 
             <div class="project-card">
 
@@ -1513,23 +1741,35 @@
                     alt="Farm Plus"
                     class="project-image">
 
+
                 <span class="project-number">
                     2.
                 </span>
+
 
                 <h3>
                     Farm Plus
                 </h3>
 
+
                 <span class="project-tech">
-                    Spring Boot | Java | REST API | MySQL
+
+                    Spring Boot |
+                    Java |
+                    REST API |
+                    MySQL
+
                 </span>
 
+
                 <p>
+
                     A Spring Boot based farm management
                     application for managing farmer
                     information and agricultural advice.
+
                 </p>
+
 
                 <a
                     class="github-btn"
@@ -1537,6 +1777,7 @@
                     target="_blank">
 
                     <i class="fab fa-github"></i>
+
                     View GitHub
 
                 </a>
@@ -1545,7 +1786,7 @@
 
 
 
-            <!-- 3 LIBRARY MANAGEMENT -->
+            <!-- LIBRARY -->
 
             <div class="project-card">
 
@@ -1554,23 +1795,35 @@
                     alt="Library Management System"
                     class="project-image">
 
+
                 <span class="project-number">
                     3.
                 </span>
+
 
                 <h3>
                     Library Management System
                 </h3>
 
+
                 <span class="project-tech">
-                    Spring Boot | Java | REST API | MySQL
+
+                    Spring Boot |
+                    Java |
+                    REST API |
+                    MySQL
+
                 </span>
 
+
                 <p>
+
                     A library management application
                     developed using Spring Boot for
                     managing books and library records.
+
                 </p>
+
 
                 <a
                     class="github-btn"
@@ -1578,6 +1831,7 @@
                     target="_blank">
 
                     <i class="fab fa-github"></i>
+
                     View GitHub
 
                 </a>
@@ -1586,7 +1840,7 @@
 
 
 
-            <!-- 4 LEAVE MANAGEMENT -->
+            <!-- LEAVE MANAGEMENT -->
 
             <div class="project-card">
 
@@ -1595,23 +1849,35 @@
                     alt="Leave Management System"
                     class="project-image">
 
+
                 <span class="project-number">
                     4.
                 </span>
+
 
                 <h3>
                     Leave Management System
                 </h3>
 
+
                 <span class="project-tech">
-                    Spring Boot | Java | REST API | MySQL
+
+                    Spring Boot |
+                    Java |
+                    REST API |
+                    MySQL
+
                 </span>
 
+
                 <p>
+
                     A Spring Boot application designed
                     for managing employee leave-related
                     information and operations.
+
                 </p>
+
 
                 <a
                     class="github-btn"
@@ -1619,6 +1885,7 @@
                     target="_blank">
 
                     <i class="fab fa-github"></i>
+
                     View GitHub
 
                 </a>
@@ -1627,7 +1894,7 @@
 
 
 
-            <!-- 5 HOSPITAL JDBC -->
+            <!-- HOSPITAL JDBC -->
 
             <div class="project-card">
 
@@ -1636,23 +1903,34 @@
                     alt="Hospital Management System"
                     class="project-image">
 
+
                 <span class="project-number">
                     5.
                 </span>
+
 
                 <h3>
                     Hospital Management System
                 </h3>
 
+
                 <span class="project-tech">
-                    JDBC | Java | MySQL
+
+                    JDBC |
+                    Java |
+                    MySQL
+
                 </span>
 
+
                 <p>
+
                     A Java JDBC based hospital patient
                     record management application for
                     handling patient-related records.
+
                 </p>
+
 
                 <a
                     class="github-btn"
@@ -1660,6 +1938,7 @@
                     target="_blank">
 
                     <i class="fab fa-github"></i>
+
                     View GitHub
 
                 </a>
@@ -1671,7 +1950,7 @@
 
 
 
-        <!-- FRONT END PROJECTS -->
+        <!-- FRONT END -->
 
         <h2 class="project-category">
             Front End Projects
@@ -1681,7 +1960,7 @@
         <div class="project-list">
 
 
-            <!-- 1 PORTFOLIO -->
+            <!-- PORTFOLIO -->
 
             <div class="project-card">
 
@@ -1690,23 +1969,34 @@
                     alt="Portfolio Website"
                     class="project-image">
 
+
                 <span class="project-number">
                     1.
                 </span>
+
 
                 <h3>
                     Portfolio Website
                 </h3>
 
+
                 <span class="project-tech">
-                    HTML | CSS | JavaScript
+
+                    HTML |
+                    CSS |
+                    JavaScript
+
                 </span>
 
+
                 <p>
+
                     A responsive personal portfolio
                     website showcasing technical skills,
                     education, certifications and projects.
+
                 </p>
+
 
                 <a
                     class="github-btn"
@@ -1714,6 +2004,7 @@
                     target="_blank">
 
                     <i class="fab fa-github"></i>
+
                     View GitHub
 
                 </a>
@@ -1722,7 +2013,7 @@
 
 
 
-            <!-- 2 E COMMERCE -->
+            <!-- E COMMERCE -->
 
             <div class="project-card">
 
@@ -1731,23 +2022,34 @@
                     alt="E-Commerce Website"
                     class="project-image">
 
+
                 <span class="project-number">
                     2.
                 </span>
+
 
                 <h3>
                     E-Commerce Website
                 </h3>
 
+
                 <span class="project-tech">
-                    HTML | CSS | JavaScript
+
+                    HTML |
+                    CSS |
+                    JavaScript
+
                 </span>
 
+
                 <p>
+
                     A front-end e-commerce website
                     designed with a responsive shopping
                     interface and modern layout.
+
                 </p>
+
 
                 <a
                     class="github-btn"
@@ -1755,6 +2057,7 @@
                     target="_blank">
 
                     <i class="fab fa-github"></i>
+
                     View GitHub
 
                 </a>
@@ -1763,7 +2066,7 @@
 
 
 
-            <!-- 3 BOOK MY SHOW -->
+            <!-- BOOK MY SHOW -->
 
             <div class="project-card">
 
@@ -1772,23 +2075,34 @@
                     alt="BookMyShow Clone"
                     class="project-image">
 
+
                 <span class="project-number">
                     3.
                 </span>
+
 
                 <h3>
                     BookMyShow Clone
                 </h3>
 
+
                 <span class="project-tech">
-                    HTML | CSS | JavaScript
+
+                    HTML |
+                    CSS |
+                    JavaScript
+
                 </span>
 
+
                 <p>
-                    A movie booking website clone with
-                    a user-friendly interface inspired
-                    by online movie ticket booking platforms.
+
+                    A movie booking website clone
+                    with a user-friendly interface
+                    inspired by online movie booking platforms.
+
                 </p>
+
 
                 <a
                     class="github-btn"
@@ -1796,6 +2110,7 @@
                     target="_blank">
 
                     <i class="fab fa-github"></i>
+
                     View GitHub
 
                 </a>
@@ -1804,7 +2119,7 @@
 
 
 
-            <!-- 4 REACT HMS -->
+            <!-- REACT HMS -->
 
             <div class="project-card">
 
@@ -1813,23 +2128,35 @@
                     alt="Hospital Management System React"
                     class="project-image">
 
+
                 <span class="project-number">
                     4.
                 </span>
+
 
                 <h3>
                     Hospital Management System (HMS)
                 </h3>
 
+
                 <span class="project-tech">
-                    React.js | JavaScript | HTML | CSS
+
+                    React.js |
+                    JavaScript |
+                    HTML |
+                    CSS
+
                 </span>
 
+
                 <p>
+
                     A React-based hospital management
                     project demonstrating component-based
                     frontend development.
+
                 </p>
+
 
                 <a
                     class="github-btn"
@@ -1837,6 +2164,7 @@
                     target="_blank">
 
                     <i class="fab fa-github"></i>
+
                     View GitHub
 
                 </a>
@@ -1850,9 +2178,9 @@
 
 
 
-    <!-- =================================
+    <!-- =========================================
          EDUCATION
-    ================================== -->
+    ========================================== -->
 
     <section
         class="education-container"
@@ -1867,17 +2195,29 @@
 
             <tr class="table-header">
 
-                <th>Qualification</th>
+                <th>
+                    Qualification
+                </th>
 
-                <th>Institution</th>
+                <th>
+                    Institution
+                </th>
 
-                <th>Branch</th>
+                <th>
+                    Branch
+                </th>
 
-                <th>Year</th>
+                <th>
+                    Year
+                </th>
 
-                <th>Location</th>
+                <th>
+                    Location
+                </th>
 
-                <th>Percentage</th>
+                <th>
+                    Percentage
+                </th>
 
             </tr>
 
@@ -1975,9 +2315,9 @@
 
 
 
-    <!-- =================================
+    <!-- =========================================
          CERTIFICATIONS
-    ================================== -->
+    ========================================== -->
 
     <section
         class="certificate-container"
@@ -2075,9 +2415,9 @@
 
 
 
-    <!-- =================================
+    <!-- =========================================
          CONTACT
-    ================================== -->
+    ========================================== -->
 
     <section
         class="contact-container"
@@ -2161,9 +2501,9 @@
 
 
 
-    <!-- =================================
+    <!-- =========================================
          FOOTER
-    ================================== -->
+    ========================================== -->
 
     <footer class="declaration-container">
 
